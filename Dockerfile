@@ -13,4 +13,4 @@ RUN pip install --no-cache-dir --upgrade pip \
 
 EXPOSE 8787
 
-CMD ["python", "-m", "codex_automation_assistant.cli", "todo-web", "--host", "0.0.0.0", "--port", "8787", "--db", "/app/data/todo.db"]
+CMD ["sh", "-c", "python -m codex_automation_assistant.cli todo-web --host 0.0.0.0 --port ${PORT:-8787} --db /app/data/todo.db"]
