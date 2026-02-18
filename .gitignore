@@ -10,6 +10,7 @@ Thumbs.db
 # Environment
 .env
 .env.*
+.venv/
 
 # Build / cache
 build/
@@ -20,3 +21,7 @@ coverage/
 node_modules/
 __pycache__/
 *.pyc
+
+# Local runtime data
+data/
+docs/reports/

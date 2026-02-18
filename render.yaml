@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: codex-todo-board
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: TODO_WEB_PASSWORD
+        sync: false
+    disk:
+      name: todo-data
+      mountPath: /app/data
+      sizeGB: 1
